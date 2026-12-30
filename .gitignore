@@ -1,0 +1,42 @@
+# team-workflow:gitignore:begin v6
+# 本机指针 / 临时证据
+.workflow/
+# 本机 AI 工具目录 / 编辑器 / IDE（含平台本地配置，不入库）
+.workbuddy/
+.opencode/
+.claude/
+.cursor/
+.codex/
+.gemini/
+.qwen/
+.pi/
+.agents/
+.continue/
+.aider*
+.aider-desk/
+.windsurf/
+.factory/
+.droid/
+.roo/
+.clinerules/
+.crush/
+.amp/
+.cline/
+.codebuddy/
+.kiro/
+.goose/
+.openhands/
+.openclaw/
+.kimi/
+.copilot/
+.dsh/
+.zed/
+.pochi/
+.antigravity/
+.command-code/
+.vscode/
+.idea/
+# OS 杂项
+.DS_Store
+Thumbs.db
+# team-workflow:gitignore:end v6

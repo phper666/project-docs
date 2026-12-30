@@ -1,0 +1,12 @@
+{
+  "businesses": {
+    "ticket-triage-agent": {
+      "display_name": "ticket-triage-agent",
+      "docs_root": "ticket-triage-agent",
+      "code_repos": {
+        "be": "https://github.com/phper666/ticket-triage-agent.git",
+        "fe": "https://github.com/phper666/ticket-triage-agent-client.git"
+      }
+    }
+  }
+}

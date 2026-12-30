@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "members": [
+    {
+      "id": "liyuzhao",
+      "name": "李愈钊",
+      "team": "ticket-triage-agent",
+      "capabilities": ["pm", "be", "fe", "qa"],
+      "accounts": {
+        "github": "phper666"
+      },
+      "status": "active"
+    }
+  ]
+}

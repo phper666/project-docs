@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "generated_at": "2026-12-30",
+  "scope": "ticket-triage-agent",
+  "businesses": [
+    {
+      "business_id": "ticket-triage-agent",
+      "docs_root": "ticket-triage-agent",
+      "requirements": []
+    }
+  ]
+}
